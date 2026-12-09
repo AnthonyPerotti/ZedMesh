@@ -1,0 +1,6 @@
+# ZED SDK 5.x must be installed first; pyzed comes from the SDK installer
+# (C:\Program Files (x86)\ZED SDK\get_python_api.py), not from PyPI.
+numpy>=1.26
+opencv-python>=4.8
+open3d>=0.18
+scipy>=1.11
